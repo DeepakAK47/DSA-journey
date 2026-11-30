@@ -59,3 +59,4 @@ Leetcode : 405, 136, 191
 - Weekly Contest 3
 - Weekly Contest 4
 - Weekly Contest 5
+- weekly Contest 530
