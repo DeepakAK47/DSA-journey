@@ -9,13 +9,16 @@ int main(){
     s.insert(30);
     s.insert(50);
     // display all the elements of set 
-    for(int ele : s){
-        cout<<ele<<" ";
-    }
+    // for(auto ele : s){
+    //     cout<<ele<<" ";
+    // }
     // finding target element
-    int target = 20;
-    if(s.find(target)!=s.end()){
-        cout<<target<<" exist";
+    int target = 70;
+    if(s.count(target)){
+    // if(s.find(target)!=s.end()){
+    //     cout<<target<<" exist";
+    // }
+    cout<<"target is present";
     }
     else{
         cout<<"Taerget element does not exist";

@@ -1,5 +1,6 @@
 //(***)
 // WAP implemnentation of the Binary Tree
+// Note -> by default it prints the values in pre order traversal.
 #include<iostream>
 using namespace std;
 class Node{
@@ -28,12 +29,28 @@ Node* d = new Node(40);
 Node* e = new Node(50); 
 Node* f = new Node(60);
 Node* g = new Node(70);
+Node* h = new Node(80);
+Node* i = new Node(90);
+Node* j = new Node(100);
+Node* k = new Node(110);
+Node* l = new Node(120);
+Node* m = new Node(130);
+Node* n = new Node(140);
+Node* o = new Node(150);
 a->left = b;
 a->right = c;
 b->left = d;
 b->right = e;
 c->left = f;
 c->right = g;
+d->left = h;
+d->right = i;
+e->left = j;
+e->right = k;
+f->left = l;
+f->right = m;
+g->left = n;
+g->right = o;
 displayTree(a);
 return 0;
 }

@@ -11,7 +11,7 @@ s.insert(20);
 s.insert(30);
 s.insert(40);
 // Printing all the elements of set
-for(int ele : s){ // : means in
+for(auto ele : s){ // : means in
     cout<<ele<<" ";
 }
 // printing size of set
