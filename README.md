@@ -13,7 +13,7 @@ LeetCode profile: [Deepak_singh01082003](https://leetcode.com/u/Deepak_singh0108
 
 ## Bucket 2: Hash Map, Hash Set, Binary Tree, Binary Search Tree, and Binary Search
 ### Hash Map and Hash Set
-LC Problems : 2442,2744,3192,3913,242,1,1207,2094,1814,500,3918,138,560,2385,3925,3927,49,1657,1497
+LC Problems : (2442,2744),3913,242,1,1207,2094,1814,500,3918,138,560,2385,3925,3927,49,1657,1497
 ### Binary Tree
 LC Problems : 543,100,226,257,236,144,94,145,102,103,199,113,437,105
 ### Binary Search Tree
@@ -27,7 +27,7 @@ LC Problems : 1005,1710,881,2182,88,3443,3969,3970,3971,781,56,435,452,480,3974
 ### Graph
 LC Problems : 72,741,121,733,1719,3963,841,133,1034
 ### Dynamic Programming
-LC Problems : 509,746,62,63,64,980,198,397,2571,322,568,1155,1143,188,1326,121,122,123,
+LC Problems : 509,746,62,63,64,980,198,397,2571,322,568,1155,1143,188,1326,121,122,123,(3192)
 
 ## Bucket 4: Fundamentals, Arrays, Strings, and Time Complexity
 
