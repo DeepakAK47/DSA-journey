@@ -27,7 +27,7 @@ LC Problems : 1005,1710,881,2182,88,3443,3969,3970,3971,781,56,435,452,480,3974
 ### Graph
 LC Problems : 72,741,121,733,1719,3963,841,133,1034
 ### Dynamic Programming
-LC Problems : 509,746,62,63,64,980,198,397,2571,322,568,1155,1143,188,1326,121,122,123,(3192)
+LC Problems : (509),746,62,63,64,980,198,397,2571,322,568,1155,1143,188,1326,121,122,123,(3192),MCM,1547,1039,5,312
 
 ## Bucket 4: Fundamentals, Arrays, Strings, and Time Complexity
 
@@ -40,7 +40,8 @@ LC Problems : 88,31,
 ### Time Complexity
 
 ## Bucket 5: Sorting, Searching, and Recursion
-### Sorting  : 406,169,455,1608,2529,119,74,2089,633,1539,268,287,41,
+### Sorting
+LC Problems : 406,169,455,1608,2529,119,74,2089,633,1539,268,287,41,
 ### Searching
 ### Recursion
 LC Problems : 78,39,22,779,38,60,29,1539
@@ -54,9 +55,13 @@ LC Problems : 78,39,22,779,38,60,29,1539
 Leetcode : 405, 136, 191
 
 
+# CodeForces Journey :
+Problem 800 Rating are : 
+
+Participated Contests:
 - Warmup Contest 1
 - Warmup Contest 2
 - Weekly Contest 3
 - Weekly Contest 4
 - Weekly Contest 5
-- weekly Contest 530
+- Weekly  Contest 530
