@@ -56,7 +56,7 @@ Leetcode : 405, 136, 191
 
 
 # CodeForces Journey :
-Problem 800 Rating are : Halloumi Boxes,Line Trip,Cover in Water,Games with Integers,JAgged Swaps
+Problem 800 Rating are : Halloumi Boxes, Line Trip, Cover in Water, Games with Integers, JAgged Swaps
 
 
 Participated Contests:
