@@ -27,4 +27,5 @@ int main(){
             if(flag==false) cout<<"No"<<endl;
         }
     }
+    return 0;
 }
