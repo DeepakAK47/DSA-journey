@@ -1,6 +1,7 @@
 # DSA Journey
 
 LeetCode profile: [Deepak_singh01082003](https://leetcode.com/u/Deepak_singh01082003/)
+CodeForces Profile : https://codeforces.com/profile/dsinghak6
 
 ## Bucket 1: Stack, Queue, and Linked List
 ### Stack
