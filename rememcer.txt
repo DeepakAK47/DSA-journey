@@ -1,0 +1,4 @@
+# stntax to initialize 2D vector  ----> vector<vector<int>>dp = vector<vector<int>>(105,vector<int>(105,1));  below public -- global scope
+but for 1D vector   vector<int>dp = vector<int>(1005,-1)   below public  ---- global vector
+
+# 

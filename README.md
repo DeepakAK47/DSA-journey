@@ -12,6 +12,8 @@
 - LC Problems : 237,287,876,19,141,142,61,83,2326,21,23,148,86,328,206,234,92,143,725,2028,2057,2074,138,230
 
 
+
+
 ## Bucket 2: Hash Map, Hash Set, Binary Tree, Binary Search Tree, and Binary Search
 ### Hash Map and Hash Set
 LC Problems : (2442,2744),3913,242,1,1207,2094,1814,500,3918,138,560,2385,3925,3927,49,1657,1497
@@ -22,16 +24,23 @@ LC Problems : 700,701,235,98,1038,108,1008,450,669,114
 ### Binary Search
 LC Problems : 367,704,69,852,33,658,633,1011,875,2187
 
+
+
+
+
 ## Bucket 3: Greedy, Graph, and Dynamic Programming
 ### Greedy
 LC Problems : 1005,1710,881,2182,88,3443,3969,3970,3971,781,56,435,452,480,3974
 ### Graph
 LC Problems : 72,741,121,733,1719,3963,841,133,1034
 ### Dynamic Programming
-LC Problems : (509),746,62,63,64,980,198,397,2571,322,568,1155,1143,188,1326,121,122,123,(3192),MCM,1547,1039,5,312
+LC Problems : (509),(746),(62),(63),(64),980,198,397,2571,322,568,1155,1143,188,1326,121,122,123,(3192),MCM,1547,1039,5,312
 
-## Bucket 4: Fundamentals, Arrays, Strings, and Time Complexity
 
+
+
+
+## Bucket 4: Fundamentals, Arrays, Strings, and Time Complexityw
 ### Fundamentals
 ### Array
 LC Problems : 88,31,
@@ -40,12 +49,20 @@ LC Problems : 88,31,
 ### String 
 ### Time Complexity
 
+
+
+
+
 ## Bucket 5: Sorting, Searching, and Recursion
 ### Sorting
 LC Problems : 406,169,455,1608,2529,119,74,2089,633,1539,268,287,41,
 ### Searching
 ### Recursion
 LC Problems : 78,39,22,779,38,60,29,1539
+
+
+
+
 
 ## Bucket 6: Special Algorithms, Heap, Backtracking, String
 ### Special Algorithms
@@ -63,7 +80,7 @@ Problem 800 Rating are : Halloumi Boxes, Line Trip, Cover in Water, Games with I
 Participated Contests:
 - Warmup Contest 1
 - Warmup Contest 2
-- Weekly Contest 3
+- Weekly Contest 3    
 - Weekly Contest 4
 - Weekly Contest 5
 - Weekly  Contest 530
