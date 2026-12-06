@@ -84,3 +84,4 @@ Participated Contests:
 - Weekly Contest 4
 - Weekly Contest 5
 - Weekly  Contest 530
+- Weekly Contest 529
