@@ -85,7 +85,7 @@ Participated Contests:
 - Weekly Contest 5
 - Weekly Contest 509   (3982),3983,3984,3985
 - Weekly Contest 510   3986,3987,3988,3989
-- Weekly  Contest 530  (4125),4126,4127,4128
 - Weekly Contest 529   (4120),(4121),4122,4123
+- Weekly  Contest 530  (4125),4126,4127,4128
 - Weekly Contest 531   (4134),4135,4136,4137
-- Weekly Contest 532   (4139),(4140),4141,4142
+- Weekly Contest 532   (4139),(4140),(4141),4142
