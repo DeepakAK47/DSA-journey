@@ -43,7 +43,7 @@ LC Problems : (509),(746),(62),(198),(prog2),(prog5),[prog8],(1155),980,397,2571
 ## Bucket 4: Fundamentals, Arrays, Strings, and Time Complexityw
 ### Fundamentals
 ### Array
-LC Problems : (31),
+LC Problems : 31,
 ### String : 2299,42
 ### Time Complexity
 ### String 
