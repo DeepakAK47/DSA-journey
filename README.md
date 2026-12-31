@@ -88,6 +88,6 @@ Participated Contests:
 - Weekly Contest 529   (4120),(4121),4122,4123
 - Weekly  Contest 530  (4125),4126,4127,4128
 - Weekly Contest 531   (4134),4135,4136,4137
-- Weekly Contest 532   (4139),(4140),4141,4142
-- Weekly Contest 533   (4148),4149,4150,4151
-- Weekly Contest 534   (4153),(4154),(4155),4156
+- Weekly Contest 532   ((4139)),[(4140)],[4141],4142
+- Weekly Contest 533   (4148),(4149),[4150],[4151]
+- Weekly Contest 534   (4153),(4154),[4155],[4156]
