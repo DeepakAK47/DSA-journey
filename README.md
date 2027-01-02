@@ -16,9 +16,9 @@
 
 ## Bucket 2: Hash Map, Hash Set, Binary Tree, Binary Search Tree, and Binary Search
 ### Binary Search
-LC Problems : (367),(704),(69),(852),[33],658,633,1011,875,2187  ===> 10
+LC Problems : (367),(704),(69),(852),[33],[658],(633),[1011],[875],[2187]  ===> 10
 -> Devide and conquer
-### Hash Map and Hash Set
+### Hash Map and Hash Set 
 LC Problems : (2442,2744),3913,242,1,1207,2094,1814,500,3918,138,560,2385,3925,3927,49,1657,1497  ===> 18
 ### Binary Tree
 LC Problems : 543,100,226,257,236,144,94,145,102,103,199,113,437,105   ==> 14
